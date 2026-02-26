@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EGOR Digital Twin</title>
+    <meta name="theme-color" content="#0ABAB5">
+    <meta name="description" content="High-Fidelity Digital Twin / Symbiotic Intelligence Interface">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/egor-icon-32x32.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="/icons/egor-icon-192x192.png">
+    
+    <!-- iOS/macOS Support -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="EGOR">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #021212;
+            overflow: hidden; 
+            overscroll-behavior: none;
+            -webkit-user-select: none;
+            user-select: none; 
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <gdm-live-audio></gdm-live-audio>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
